@@ -19,7 +19,7 @@ Public, MIT. `README.md` is both the user guide and the contract's human spec.
 
 ## Where things are
 
-README.md's file map shows every file with its own first line; the agents repo's `automation/bin/file-map .` rewrites it after you add, move or rename files.
+The file map (every file with its own first line) is kept in Sven's vault, not in README.md, because this repo is public; the agents repo's `automation/bin/file-map .` rewrites it after you add, move or rename files.
 
 ## Rules the tests only partly enforce
 - Privacy is an allowlist. Snapshots, events, SQLite and exports carry only the fields `contracts/v1/*.schema.json` names;
