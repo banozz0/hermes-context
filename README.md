@@ -1,5 +1,8 @@
 # Hermes Context
 
+> [!NOTE]
+> **No longer maintained.** This repo is archived: it still installs and works as it is, but it gets no updates, fixes or support for newer Hermes versions. You're welcome to fork it.
+
 Live Hermes Discord sessions in your menu bar.
 
 ![The Hermes Context popover under its warning icon: seven Discord sessions across three profiles, two at or above the 30% context threshold](.github/screenshot.png)
